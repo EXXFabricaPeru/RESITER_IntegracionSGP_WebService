@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\jguajardo\Desktop\resiterws</_PublishTargetUrl>
+    <History>True|2025-09-04T16:58:30.7197113Z;True|2025-09-04T12:48:24.9858869-04:00;True|2025-09-04T12:41:52.9217230-04:00;True|2025-09-04T12:40:54.5748861-04:00;True|2025-04-03T16:05:44.4915303-03:00;True|2025-04-03T16:03:40.0092548-03:00;True|2025-03-18T17:46:51.2154481-03:00;True|2025-03-05T15:19:47.5046368-03:00;True|2025-03-05T14:57:41.4076430-03:00;True|2025-03-05T14:00:02.2243012-03:00;True|2025-03-05T13:54:33.0946740-03:00;True|2025-03-05T13:32:05.4045557-03:00;True|2025-03-05T12:36:49.8613651-03:00;True|2025-03-05T11:41:04.5022480-03:00;True|2025-03-05T11:40:14.9879296-03:00;True|2025-03-04T18:00:12.0596452-03:00;True|2025-02-21T10:46:08.1386615-03:00;True|2024-12-20T14:02:35.3269464-03:00;True|2024-12-20T14:00:38.4764765-03:00;True|2024-12-20T13:59:29.0620216-03:00;True|2024-12-20T13:51:43.9129576-03:00;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="ApplicationInsights.config">
+      <publishTime>12/04/2024 13:06:30</publishTime>
+    </File>
+    <File Include="bin/ApplicationInsights.config">
+      <publishTime>12/04/2024 13:06:30</publishTime>
+    </File>
+    <File Include="bin/DotNetZip.dll">
+      <publishTime>11/10/2023 12:07:03</publishTime>
+    </File>
+    <File Include="bin/EAGetMail.dll">
+      <publishTime>11/10/2023 12:07:03</publishTime>
+    </File>
+    <File Include="bin/EASendMail.dll">
+      <publishTime>11/10/2023 12:07:03</publishTime>
+    </File>
+    <File Include="bin/FEX.Core.dll">
+      <publishTime>09/04/2025 12:40:49</publishTime>
+    </File>
+    <File Include="bin/FEX.Core.pdb">
+      <publishTime>09/04/2025 12:40:49</publishTime>
+    </File>
+    <File Include="bin/FEX.DBHelper.dll">
+      <publishTime>09/04/2025 12:40:46</publishTime>
+    </File>
+    <File Include="bin/FEX.DBHelper.pdb">
+      <publishTime>09/04/2025 12:40:46</publishTime>
+    </File>
+    <File Include="bin/FEX.Library.dll">
+      <publishTime>12/20/2024 13:51:41</publishTime>
+    </File>
+    <File Include="bin/FEX.Library.pdb">
+      <publishTime>12/20/2024 13:51:41</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Agent.Intercept.dll">
+      <publishTime>06/27/2017 08:59:34</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.DependencyCollector.dll">
+      <publishTime>11/30/2023 19:35:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.DependencyCollector.pdb">
+      <publishTime>11/30/2023 19:33:56</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.PerfCounterCollector.dll">
+      <publishTime>11/30/2023 19:35:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.PerfCounterCollector.pdb">
+      <publishTime>11/30/2023 19:33:56</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.ServerTelemetryChannel.dll">
+      <publishTime>11/30/2023 19:36:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.ServerTelemetryChannel.pdb">
+      <publishTime>11/30/2023 19:33:56</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Web.dll">
+      <publishTime>11/30/2023 19:35:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Web.pdb">
+      <publishTime>11/30/2023 19:34:00</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.WindowsServer.dll">
+      <publishTime>11/30/2023 19:36:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.WindowsServer.pdb">
+      <publishTime>11/30/2023 19:33:58</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationInsights.dll">
+      <publishTime>11/30/2023 19:36:02</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationInsights.pdb">
+      <publishTime>11/30/2023 19:33:42</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.TelemetryCorrelation.dll">
+      <publishTime>07/02/2020 17:36:22</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Diagnostics.Tracing.EventSource.dll">
+      <publishTime>10/22/2021 20:47:28</publishTime>
+    </File>
+    <File Include="bin/System.Buffers.dll">
+      <publishTime>02/19/2020 07:05:18</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>03/19/2024 16:38:18</publishTime>
+    </File>
+    <File Include="bin/System.Memory.dll">
+      <publishTime>05/07/2022 23:31:02</publishTime>
+    </File>
+    <File Include="bin/System.Numerics.Vectors.dll">
+      <publishTime>05/15/2018 09:29:44</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.CompilerServices.Unsafe.dll">
+      <publishTime>10/22/2021 20:40:18</publishTime>
+    </File>
+    <File Include="bin/WSIntegracionSAP_SGP.dll">
+      <publishTime>09/04/2025 12:58:28</publishTime>
+    </File>
+    <File Include="bin/WSIntegracionSAP_SGP.pdb">
+      <publishTime>09/04/2025 12:58:28</publishTime>
+    </File>
+    <File Include="IntegracionSAP_SGP.asmx">
+      <publishTime>11/11/2024 16:40:45</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>11/11/2024 16:40:45</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>09/04/2025 12:40:50</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\wsintegracionsap_sgp\\logica\\integracionsap_sgp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|solutionrelative:wsintegracionsap_sgp\\logica\\integracionsap_sgp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\wsintegracionsap_sgp\\integracionsap_sgp.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|solutionrelative:wsintegracionsap_sgp\\integracionsap_sgp.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\wsintegracionsap_sgp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|solutionrelative:wsintegracionsap_sgp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WSIntegracionSAP_SGP||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\wsintegracionsap_sgp\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|solutionrelative:wsintegracionsap_sgp\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED2C5D8-198C-4AE5-BB8C-EDCF585EA076}|WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj|c:\\exxis_dev\\wsintegracionsap_sgp\\wsintegracionsap_sgp\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WSIntegracionSAP_SGP",
+              "DocumentMoniker": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj",
+              "RelativeDocumentMoniker": "WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj",
+              "ToolTip": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj",
+              "RelativeToolTip": "WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-21T16:54:17.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IntegracionSAP_SGP.cs",
+              "DocumentMoniker": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\Logica\\IntegracionSAP_SGP.cs",
+              "RelativeDocumentMoniker": "WSIntegracionSAP_SGP\\Logica\\IntegracionSAP_SGP.cs",
+              "ToolTip": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\Logica\\IntegracionSAP_SGP.cs",
+              "RelativeToolTip": "WSIntegracionSAP_SGP\\Logica\\IntegracionSAP_SGP.cs",
+              "ViewState": "AgIAAMcIAAAAAAAAAAAmwOEIAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:36:10.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IntegracionSAP_SGP.asmx.cs",
+              "DocumentMoniker": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\IntegracionSAP_SGP.asmx.cs",
+              "RelativeDocumentMoniker": "WSIntegracionSAP_SGP\\IntegracionSAP_SGP.asmx.cs",
+              "ToolTip": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\IntegracionSAP_SGP.asmx.cs",
+              "RelativeToolTip": "WSIntegracionSAP_SGP\\IntegracionSAP_SGP.asmx.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:35:21.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\packages.config",
+              "RelativeDocumentMoniker": "WSIntegracionSAP_SGP\\packages.config",
+              "ToolTip": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\packages.config",
+              "RelativeToolTip": "WSIntegracionSAP_SGP\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-20T09:26:59.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\Web.config",
+              "RelativeDocumentMoniker": "WSIntegracionSAP_SGP\\Web.config",
+              "ToolTip": "C:\\EXXIS_DEV\\WSIntegracionSAP_SGP\\WSIntegracionSAP_SGP\\Web.config",
+              "RelativeToolTip": "WSIntegracionSAP_SGP\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-20T09:17:12.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

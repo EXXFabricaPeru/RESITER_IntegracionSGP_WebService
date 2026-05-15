@@ -1,0 +1,8 @@
+2025-03-05 12:15:47 - Inicio de autenticación para Usuario: , DNI: 
+2025-03-05 12:15:47 - Intentando conectar a la BD principal: FEX_CL en 192.168.1.58:30015
+2025-03-05 12:15:47 - Conexión a BD principal exitosa.
+2025-03-05 12:15:47 - Buscando compañía para DNI:  en el ambiente 1
+2025-03-05 12:15:47 - No se encontró información para el DNI ''.
+2025-03-05 12:16:05 - Inicio de autenticación para Usuario: , DNI: 
+2025-03-05 12:16:06 - Intentando conectar a la BD principal: FEX_CL en 192.168.1.58:30015
+2025-03-05 12:16:50 - Conexión a BD principal exitosa.

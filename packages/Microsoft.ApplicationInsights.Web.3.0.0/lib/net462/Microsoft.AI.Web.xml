@@ -1,0 +1,548 @@
+<?xml version="1.0"?>
+<doc xml:lang="en">
+    <assembly>
+        <name>Microsoft.AI.Web</name>
+    </assembly>
+    <members>
+        <member name="T:Microsoft.ApplicationInsights.Web.AccountIdActivityProcessor">
+            <summary>
+            An activity processor that will set the User Account ID on activities.
+            Account ID is derived from authenticated user cookie.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.AccountIdActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.AccountIdActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.AccountIdActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets the user account ID tag.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule">
+            <summary>
+            Platform agnostic module for web application instrumentation.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule.Init(System.Web.HttpApplication)">
+            <summary>
+            Initializes module for a given application.
+            </summary>
+            <param name="context">HttpApplication instance.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule.Dispose">
+            <summary>
+            Required IDisposable implementation.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule.ConfigureOpenTelemetryWithOptions(OpenTelemetry.IOpenTelemetryBuilder,Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions)">
+            <summary>
+            Configures OpenTelemetry builder with options that require OpenTelemetry API access.
+            Note: Classic ASP.NET doesn't use DI, so we can only configure things through the builder's direct API.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule.TrySetInternalProperty(System.Object,System.String,System.Boolean)">
+            <summary>
+            Tries to set an internal property on an object using reflection.
+            Used to configure internal properties on AzureMonitorExporterOptions.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.AuthenticatedUserIdActivityProcessor">
+            <summary>
+            An activity processor that will set the Authenticated User ID on activities.
+            Authenticated User ID is derived from authenticated user cookie.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.AuthenticatedUserIdActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.AuthenticatedUserIdActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.AuthenticatedUserIdActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets the authenticated user ID tag.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor">
+            <summary>
+            Activity processor that populates client IP address for the current request.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor.HeaderNames">
+            <summary>
+            Gets a list of request header names that is used to check client id.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor.HeaderValueSeparators">
+            <summary>
+            Gets or sets a header values separator.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor.UseFirstIp">
+            <summary>
+            Gets or sets a value indicating whether the first or the last IP should be used from the lists of IPs in the header.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.ClientIpHeaderActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets the client IP address tag.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions">
+            <summary>
+            Holds configuration options read from ApplicationInsights.config file.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.ConnectionString">
+            <summary>
+            Gets or sets the connection string for Application Insights.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.DisableTelemetry">
+            <summary>
+            Gets or sets a value indicating whether telemetry collection is disabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.SamplingRatio">
+            <summary>
+            Gets or sets the sampling ratio (0.0 to 1.0). 1.0 means 100% of telemetry is sent.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.TracesPerSecond">
+            <summary>
+            Gets or sets the rate limit for traces per second.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.StorageDirectory">
+            <summary>
+            Gets or sets the directory path for offline storage.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.DisableOfflineStorage">
+            <summary>
+            Gets or sets a value indicating whether offline storage is disabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.EnableTraceBasedLogsSampler">
+            <summary>
+            Gets or sets a value indicating whether trace-based logs sampler is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.EnableQuickPulseMetricStream">
+            <summary>
+            Gets or sets a value indicating whether quick pulse metric stream (live metrics) is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.EnablePerformanceCounterCollectionModule">
+            <summary>
+            Gets or sets a value indicating whether performance counter collection is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.AddAutoCollectedMetricExtractor">
+            <summary>
+            Gets or sets a value indicating whether auto-collected metric extractor is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.EnableDependencyTrackingTelemetryModule">
+            <summary>
+            Gets or sets a value indicating whether dependency tracking is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.EnableRequestTrackingTelemetryModule">
+            <summary>
+            Gets or sets a value indicating whether request tracking is enabled.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigOptions.ApplicationVersion">
+            <summary>
+            Gets or sets the application version.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader">
+            <summary>
+            Reads configuration from ApplicationInsights.config file.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.GetConnectionString">
+            <summary>
+            Reads the connection string from ApplicationInsights.config file.
+            </summary>
+            <returns>The connection string if found; otherwise, null.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.GetConfigurationOptions">
+            <summary>
+            Reads all configuration options from ApplicationInsights.config file.
+            </summary>
+            <returns>The configuration options if found; otherwise, null.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.GetConfigFilePath">
+            <summary>
+            Gets the full path to the ApplicationInsights.config file.
+            </summary>
+            <returns>The full path to the config file, or null if not found.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.ReadConfigurationFromFile(System.String)">
+            <summary>
+            Reads all configuration options from the XML ApplicationInsights configuration file.
+            </summary>
+            <param name="configPath">The path to the config file.</param>
+            <returns>The configuration options if found; otherwise, null.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.ReadStringElement(System.Xml.Linq.XElement,System.String)">
+            <summary>
+            Reads a string element from the XML.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.ReadBoolElement(System.Xml.Linq.XElement,System.String)">
+            <summary>
+            Reads a boolean element from the XML.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.ReadFloatElement(System.Xml.Linq.XElement,System.String)">
+            <summary>
+            Reads a float element from the XML.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ApplicationInsightsConfigurationReader.ReadDoubleElement(System.Xml.Linq.XElement,System.String)">
+            <summary>
+            Reads a double element from the XML.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.HttpContextExtensions">
+            <summary>
+            HttpContext Extensions for Activity Processors.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.HttpContextExtensions.GetRequest(System.Web.HttpContext)">
+            <summary>
+            Gets the HttpRequest from the HttpContext.
+            </summary>
+            <param name="context">The HttpContext.</param>
+            <returns>The HttpRequest.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.HttpContextExtensions.CreateRequestNamePrivate(System.Web.HttpContext)">
+            <summary>
+            Creates a request name from the HttpContext using route data.
+            </summary>
+            <param name="context">The HttpContext.</param>
+            <returns>The request name in format "VERB Controller/Action" or "VERB Path".</returns>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.HttpRequestExtensions">
+            <summary>
+            HttpRequest Extensions.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.RequestTrackingConstants">
+            <summary>
+            Request tracking constants and keys.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.RequestTrackingConstants.RequestTelemetryItemName">
+            <summary>
+            Name of the HttpContext item containing RequestTelemetry object.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.RequestTrackingConstants.WebAuthenticatedUserCookieName">
+            <summary>
+            The name of the cookie which holds authenticated user context information.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource">
+            <summary>
+            ETW EventSource tracing class.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource.Log">
+            <summary>
+            Instance of the PlatformEventSource class.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource.Keywords">
+            <summary>
+            Keywords for the PlatformEventSource. Those keywords should match keywords in Core.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource.Keywords.UserActionable">
+            <summary>
+            Key word for user actionable events.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource.Keywords.Diagnostics">
+            <summary>
+            Diagnostics tracing keyword.
+            </summary>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Web.Implementation.WebEventSource.Keywords.VerboseFailure">
+            <summary>
+            Keyword for errors that trace at Verbose level.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.Implementation.ActivityFilterProcessor">
+            <summary>
+            An OpenTelemetry processor that filters activities based on ApplicationInsightsServiceOptions settings.
+            When EnableDependencyTrackingTelemetryModule is false, filters out Client, Internal, and Producer activities.
+            When EnableRequestTrackingTelemetryModule is false, filters out Server and Consumer activities.
+            Filtering is done by setting Activity.IsAllDataRequested to false, which prevents export while maintaining context propagation.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ActivityFilterProcessor.#ctor(System.Boolean,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.Implementation.ActivityFilterProcessor"/> class for classic ASP.NET.
+            </summary>
+            <param name="enableDependencyTracking">Whether dependency tracking is enabled.</param>
+            <param name="enableRequestTracking">Whether request tracking is enabled.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.Implementation.ActivityFilterProcessor.OnStart(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity is started. Applies filtering logic based on activity kind and service options.
+            </summary>
+            <param name="activity">The activity being started.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.SessionActivityProcessor">
+            <summary>
+            An activity processor that will set the Session properties on activities.
+            Session information is derived from the session cookie.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.SessionActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.SessionActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.SessionActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets the session ID tag.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.SyntheticUserAgentActivityProcessor">
+            <summary>
+            An activity processor that determines if the request came from a synthetic source based on the user agent string.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.SyntheticUserAgentActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.SyntheticUserAgentActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="P:Microsoft.ApplicationInsights.Web.SyntheticUserAgentActivityProcessor.Filters">
+            <summary>
+            Gets or sets the configured patterns for matching synthetic traffic filters through user agent string.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.SyntheticUserAgentActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets synthetic source tag if user agent matches filters.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.UserActivityProcessor">
+            <summary>
+            An activity processor that will set the User ID on activities.
+            User ID is derived from user cookie.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.UserActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.UserActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.UserActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets the user ID tag.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Web.WebTestActivityProcessor">
+            <summary>
+            An activity processor that will update the User, Session and Operation contexts if request originates from a web test.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.WebTestActivityProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microsoft.ApplicationInsights.Web.WebTestActivityProcessor"/> class.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Web.WebTestActivityProcessor.OnEnd(System.Diagnostics.Activity)">
+            <summary>
+            Called when an activity ends. Sets web test specific tags if request is from availability monitoring.
+            </summary>
+            <param name="activity">The activity that ended.</param>
+        </member>
+        <member name="F:Microsoft.ApplicationInsights.Common.ActivityHelpers.RequestActivityItemName">
+            <summary>
+            Name of the item under which Activity created by request tracking (if any) will be stored
+            It's exactly the same as one Microsoft.AspNet.TelemetryCorrelation uses
+            https://github.com/aspnet/Microsoft.AspNet.TelemetryCorrelation/blob/6ccf0729050be4fac6797fa85af0200883db1c83/src/Microsoft.AspNet.TelemetryCorrelation/ActivityHelper.cs#L33
+            so that TelemetryCorrelation will restore and treat 'our' Activity as it's own.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Common.ActivityHelpers.IsHierarchicalRequestId(System.String)">
+            <summary> 
+            Checks if given RequestId is hierarchical.
+            </summary>
+            <param name="requestId">Request id.</param>
+            <returns>True if requestId is hierarchical false otherwise.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Common.ActivityHelpers.RestoreActivityIfNeeded(System.Collections.IDictionary)">
+            <summary>
+            It's possible that a request is executed in both native threads and managed threads,
+            in such case Activity.Current will be lost during native thread and managed thread switch.
+            This method is intended to restore the current activity in order to correlate the child
+            activities with the root activity of the request.
+            </summary>
+            <param name="contextItems">Dictionary of HttpContext.Items.</param>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Common.AppMapCorrelationEventSource">
+            <summary>
+            ETW EventSource tracing class.
+            </summary>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AppServiceResourceDetector">
+            <summary>
+            Resource detector for Azure AppService environment.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AppServiceResourceDetector.Detect">
+            <inheritdoc/>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AzureContainerAppsResourceDetector">
+            <summary>
+            Resource detector for Azure Container Apps environment.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AzureContainerAppsResourceDetector.Detect">
+            <inheritdoc/>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AzureVMResourceDetector">
+            <summary>
+            Resource detector for Azure VM environment.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.AzureVMResourceDetector.Detect">
+            <inheritdoc/>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard">
+            <summary>
+            Methods for guarding against exception throwing values.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfNull(System.Object,System.String)">
+            <summary>
+            Throw an exception if the value is null.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfNullOrEmpty(System.String,System.String)">
+            <summary>
+            Throw an exception if the value is null or empty.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfNullOrWhitespace(System.String,System.String)">
+            <summary>
+            Throw an exception if the value is null or whitespace.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfZero(System.Int32,System.String,System.String)">
+            <summary>
+            Throw an exception if the value is zero.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="message">The message to use in the thrown exception.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfInvalidTimeout(System.Int32,System.String)">
+            <summary>
+            Throw an exception if the value is not considered a valid timeout.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfOutOfRange(System.Int32,System.String,System.Int32,System.Int32,System.String,System.String,System.String)">
+            <summary>
+            Throw an exception if the value is not within the given range.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+            <param name="min">The inclusive lower bound.</param>
+            <param name="max">The inclusive upper bound.</param>
+            <param name="minName">The name of the lower bound.</param>
+            <param name="maxName">The name of the upper bound.</param>
+            <param name="message">An optional custom message to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfOutOfRange(System.Double,System.String,System.Double,System.Double,System.String,System.String,System.String)">
+            <summary>
+            Throw an exception if the value is not within the given range.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+            <param name="min">The inclusive lower bound.</param>
+            <param name="max">The inclusive upper bound.</param>
+            <param name="minName">The name of the lower bound.</param>
+            <param name="maxName">The name of the upper bound.</param>
+            <param name="message">An optional custom message to use in the thrown exception.</param>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.Azure.Guard.ThrowIfNotOfType``1(System.Object,System.String)">
+            <summary>
+            Throw an exception if the value is not of the expected type.
+            </summary>
+            <param name="value">The value to check.</param>
+            <param name="paramName">The parameter name to use in the thrown exception.</param>
+            <typeparam name="T">The type attempted to convert to.</typeparam>
+            <returns>The value casted to the specified type.</returns>
+        </member>
+        <member name="T:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.AzureResourceBuilderExtensions">
+            <summary>
+            Extension methods to simplify registering of Azure resource detectors.
+            </summary>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.AzureResourceBuilderExtensions.AddAzureAppServiceDetector(OpenTelemetry.Resources.ResourceBuilder)">
+            <summary>
+            Enables Azure App Service resource detector.
+            </summary>
+            <param name="builder">The <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</param>
+            <returns>The instance of <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.AzureResourceBuilderExtensions.AddAzureVMDetector(OpenTelemetry.Resources.ResourceBuilder)">
+            <summary>
+            Enables Azure VM resource detector.
+            </summary>
+            <param name="builder">The <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</param>
+            <returns>The instance of <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</returns>
+        </member>
+        <member name="M:Microsoft.ApplicationInsights.Shared.Vendoring.OpenTelemetry.Resources.AzureResourceBuilderExtensions.AddAzureContainerAppsDetector(OpenTelemetry.Resources.ResourceBuilder)">
+            <summary>
+            Enables Azure Container Apps resource detector.
+            </summary>
+            <param name="builder">The <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</param>
+            <returns>The instance of <see cref="T:OpenTelemetry.Resources.ResourceBuilder"/> being configured.</returns>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute">
+            <summary>Allows capturing of the expressions passed to a method.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullAttribute">
+            <summary>Specifies that an output is not <see langword="null"/> even if
+            the corresponding type allows it. Specifies that an input argument was
+            not <see langword="null"/> when the call returns.</summary>
+        </member>
+    </members>
+</doc>
